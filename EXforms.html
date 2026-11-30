@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1>Cadastro da Liga dos Programadores</h1>
+
+<form action="">
+
+    <label for="">Nome: </label>
+    <input type="text" placeholder="Digite seu Nome">
+
+    <p>
+        <label for="">Email: </label>
+        <input type="email" placeholder="Digite seu E-mail">
+        -
+        <label for="">Password: </label>
+        <input type="password" placeholder="Digite sua Senha">
+    </p>
+
+    <p>
+        <label for="">Data de Nascimento: </label>
+        <input type="date">
+        -
+        <label for="">Foto: </label>
+        <input type="file" id="imagem" name="imagem">        
+    </p>
+
+    <p>
+        <label for="">Nacionalidade:</label>
+        <input type="text" placeholder="Digite a sua nacionalidade">
+        -
+        <label for="">Gênero:</label>
+        <input type="radio" name="GNR" value="mulher">
+        Mulher
+        <input type="radio" name="GNR" value="homem">
+        Homem
+        <input type="radio" name="GNR" value="não informar">
+        Não informar
+    </p>
+
+    <p>linguagens que você domina: </p>
+    <input type="checkbox" name="dominio" value="javascript">
+    JavaScript
+    -
+    <input type="checkbox" name="dominio" value="python">
+    Python
+    -
+    <input type="checkbox" name="dominio" value="java">
+    Java
+
+    <p></p>
+    <textarea name="mensagem" id="mensagem" rows="5" cols="33">Porque você quer ser um programador</textarea>
+
+    <p>
+        <input type="submit" value="Criar">
+    </p>
+
+</form>
+
+</body>
+</html>
